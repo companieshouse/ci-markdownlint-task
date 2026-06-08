@@ -4,7 +4,7 @@ ARG MARKDOWNLINT_CLI_VERSION=0.17.0
 
 RUN  dnf upgrade -y \
   && dnf update \
-  && dnf install -y findutils-1:4.8.0 file-5.39 \
+  && dnf install -y findutils-1:4.8.0 file-5.39 make-1:4.3 \
   && dnf clean all \
   && npm install markdownlint-cli2@"${MARKDOWNLINT_CLI_VERSION}" --global
 
